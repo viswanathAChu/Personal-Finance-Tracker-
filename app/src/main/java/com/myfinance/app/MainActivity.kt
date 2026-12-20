@@ -1,6 +1,7 @@
 package com.myfinance.app
 
 import android.os.Bundle
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.background
@@ -496,7 +497,7 @@ fun EmptyState(title: String, subtitle: String) {
         }
     }
 }
-
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AddTransactionDialog(
     accounts: List<AccountEntity>,
